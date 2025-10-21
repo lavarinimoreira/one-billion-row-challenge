@@ -1,0 +1,7 @@
+Belo Horizonte;25.5
+Sete Lagoas;21.6
+Barbacena;8.0
+Curitiba;-78.5
+Barbacena;11.4
+Belo Horizonte;18.3
+Belo Horizonte;22.8
